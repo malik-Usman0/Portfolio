@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Muhammad Usman – Web designer for Shopify, WordPress and Wix</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F1F3F0;--surface:#FFFFFF;--ink:#14201F;--muted:#55645F;--line:#D5DBD6;--teal:#0E6B66;--gold:#F0B429;--on-teal:#FFFFFF;--chrome:#E3E8E4;
+--disp:'Bricolage Grotesque',Georgia,serif;--body:'Public Sans',system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E1716;--surface:#16231F;--ink:#EAF0EC;--muted:#9DB0A9;--line:#2A3B36;--teal:#4FC3BA;--gold:#F0B429;--on-teal:#0E1716;--chrome:#22332E}}
+:root[data-theme="dark"]{--bg:#0E1716;--surface:#16231F;--ink:#EAF0EC;--muted:#9DB0A9;--line:#2A3B36;--teal:#4FC3BA;--gold:#F0B429;--on-teal:#0E1716;--chrome:#22332E}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.logo{font:800 20px var(--disp);text-decoration:none}
+nav a{margin-left:24px;text-decoration:none;font-weight:500;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center;padding:48px 0 88px}
+h1{font:800 clamp(38px,5.4vw,66px)/1.02 var(--disp);letter-spacing:-.025em;margin:0 0 24px}
+.lede{font-size:19px;color:var(--muted);max-width:52ch;margin:0 0 32px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--teal)}
+.btn.main{background:var(--teal);color:var(--on-teal)}
+.btn.ghost{color:var(--ink);border-color:var(--line)}
+.btn:hover{transform:translateY(-2px)}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px;color:var(--muted);font-size:15px}
+.facts b{color:var(--ink);font-weight:600}
+.frame{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 24px 50px -28px rgba(10,30,28,.45)}
+.bar{height:34px;background:var(--chrome);display:flex;align-items:center;gap:6px;padding:0 14px}
+.bar i{width:10px;height:10px;border-radius:50%;background:var(--muted);opacity:.45}
+.view{height:var(--h,420px);overflow:hidden;position:relative}
+.view img{display:block;width:100%;height:auto;transform:translateY(0);transition:transform 7s cubic-bezier(.4,0,.2,1)}
+.frame:hover .view img,.frame:focus-within .view img{transform:translateY(calc(-100% + var(--h,420px)))}
+.hero .frame{--h:460px}
+.hero .view img{animation:drift 16s ease-in-out 1s 1 forwards}
+@keyframes drift{to{transform:translateY(calc(-100% + 460px))}}
+.stack{position:relative}
+.stack .small{position:absolute;width:46%;left:-9%;bottom:-34px;--h:200px}
+.stack .small .view img{animation:none}
+section{padding:80px 0;border-top:1px solid var(--line)}
+h2{font:800 clamp(30px,4vw,46px)/1.08 var(--disp);letter-spacing:-.02em;margin:0 0 14px;max-width:20ch}
+.sub{color:var(--muted);max-width:56ch;margin:0 0 56px}
+.proj{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center;margin-bottom:84px}
+.proj:nth-of-type(even){grid-template-columns:1fr 1.25fr}
+.proj:nth-of-type(even) .frame{order:2}
+.proj h3{font:700 28px/1.15 var(--disp);margin:0 0 6px}
+.kind{color:var(--teal);font-weight:600;margin:0 0 14px}
+.proj p{margin:0 0 16px;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.tags li{border:1px solid var(--line);border-radius:6px;padding:4px 10px;font-size:14px;background:var(--surface)}
+.hint{font-size:14px;color:var(--muted);margin-top:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:26px}
+.card h3{font:700 21px var(--disp);margin:0 0 8px}
+.card p{margin:0;color:var(--muted);font-size:16px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:s;padding:0;list-style:none;margin:0}
+.steps li{counter-increment:s;border-top:3px solid var(--teal);padding-top:16px}
+.steps li::before{content:counter(s);font:800 30px var(--disp);color:var(--teal);display:block}
+.steps b{display:block;font:700 19px var(--disp);margin:2px 0 4px}
+.steps span{color:var(--muted);font-size:16px}
+.cta{background:var(--teal);color:var(--on-teal);border-radius:20px;padding:56px;margin:0 0 72px}
+.cta h2{max-width:18ch;color:var(--on-teal)}
+.cta p{max-width:50ch;margin:0 0 28px;opacity:.92}
+.cta .btn.main{background:var(--gold);color:#14201F;border-color:var(--gold)}
+.cta .btn.ghost{color:var(--on-teal);border-color:currentColor}
+.cta address{font-style:normal;margin-top:28px;font-size:16px;opacity:.92;line-height:1.9}
+footer{padding:0 0 40px;color:var(--muted);font-size:14px}
+@media (max-width:860px){
+.hero,.proj,.proj:nth-of-type(even){grid-template-columns:1fr;gap:36px}
+.proj:nth-of-type(even) .frame{order:0}
+.grid3,.steps{grid-template-columns:1fr 1fr}
+.stack .small{display:none}
+.cta{padding:36px 24px}nav a{margin-left:16px}}
+@media (max-width:540px){.grid3,.steps{grid-template-columns:1fr}nav a:not(:last-child){display:none}}
+@media (prefers-reduced-motion:reduce){.hero .view img{animation:none}.view img{transition:none}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="logo" href="#top">Muhammad Usman</a><nav><a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#contact">Contact</a></nav></header>
+
+<main id="top">
+<div class="hero">
+ <div>
+  <h1>Websites and online stores that make it easy to buy, book, or call.</h1>
+  <p class="lede">I’m Muhammad Usman, a web designer in Pakistan. I build Shopify, WordPress and Wix sites for small businesses and agencies, and set them up so people can find them on Google.</p>
+  <div class="btns"><a class="btn main" href="mailto:tgmalikusman@gmail.com?subject=New%20project">Start a project</a><a class="btn ghost" href="#work">See six live builds</a></div>
+  <div class="facts"><span><b>Shopify</b> stores</span><span><b>WordPress</b> + Elementor</span><span><b>Wix Studio</b> + Velo</span><span><b>SEO</b> basics</span></div>
+ </div>
+ <div class="stack">
+  <div class="frame"><div class="bar"><i></i><i></i><i></i></div><div class="view"><img src="images/innovexa.jpg" alt="Innovexa Solutions agency website, full page"></div></div>
+  <div class="frame small" aria-hidden="true"><div class="bar"><i></i><i></i><i></i></div><div class="view"><img src="images/stkitts.jpg" alt=""></div></div>
+ </div>
+</div>
+
+<section id="work">
+ <h2>Recent work</h2>
+ <p class="sub">Each preview shows the full page. Hover over one, or focus it with the keyboard, to scroll through it.</p>
+
+ <article class="proj"><div class="frame" tabindex="0"><div class="bar"><i></i><i></i><i></i></div><div class="view"><img src="images/innovexa.jpg" alt="Innovexa Solutions website, full page" loading="lazy"></div></div>
+  <div><h3>Innovexa Solutions</h3><p class="kind">Digital agency website</p><p>A site for a web design and SEO agency, with a clear services list, a portfolio section and a “Get a quote” button in the header on every page.</p><ul class="tags"><li>WordPress</li><li>Elementor Pro</li><li>Lead-focused layout</li></ul></div></article>
+
+ <article class="proj"><div class="frame" tabindex="0"><div class="bar"><i></i><i></i><i></i></div><div class="view"><img src="images/stkitts.jpg" alt="St. Kitts Villas Escape website, full page" loading="lazy"></div></div>
+  <div><h3>St. Kitts Villas Escape</h3><p class="kind">Vacation rental website</p><p>A booking-style site for two villas, Villa Topaz and Villa Sapphire. Big photography and short island copy lead guests from the first screen to the villa pages.</p><ul class="tags"><li>WordPress</li><li>Photo-led design</li><li>Contact enquiries</li></ul></div></article>
+
+ <article class="proj"><div class="frame" tabindex="0"><div class="bar"><i></i><i></i><i></i></div><div class="view"><img src="images/counter.jpg" alt="Counter Solutions natural stone website, full page" loading="lazy"></div></div>
+  <div><h3>Counter Solutions</h3><p class="kind">Natural stone supplier website</p><p>A full-width warehouse photo opens the site, with two clear buttons: read more or get in touch. Built to show the range and bring in quote requests.</p><ul class="tags"><li>Business website</li><li>Quote and contact CTAs</li></ul></div></article>
+
+ <article class="proj"><div class="frame" tabindex="0"><div class="bar"><i></i><i></i><i></i></div><div class="view"><img src="images/bridal.jpg" alt="Bridal storefront website, full page" loading="lazy"></div></div>
+  <div><h3>Bridal storefront</h3><p class="kind">Fashion e-commerce store</p><p>A soft, editorial store for wedding dresses. Floral artwork frames the hero, and the catalog, search, account and cart stay within reach.</p><ul class="tags"><li>Online store</li><li>Catalog and cart</li><li>Brand styling</li></ul></div></article>
+
+ <article class="proj"><div class="frame" tabindex="0"><div class="bar"><i></i><i></i><i></i></div><div class="view"><img src="images/azhar.jpg" alt="Azhar Store online grocery website" loading="lazy"></div></div>
+  <div><h3>Azhar Store</h3><p class="kind">Online grocery store</p><p>A grocery shop with product search, category icons, a deals banner, wishlist, cart and a WhatsApp button so shoppers can ask questions before they order.</p><ul class="tags"><li>Online store</li><li>Category navigation</li><li>WhatsApp chat</li></ul></div></article>
+
+ <article class="proj"><div class="frame" tabindex="0"><div class="bar"><i></i><i></i><i></i></div><div class="view"><img src="images/gratitude.jpg" alt="Gratitude and productivity journal store, full page" loading="lazy"></div></div>
+  <div><h3>Journey to My Best Self</h3><p class="kind">Journal product store</p><p>A single-product-focused store for a gratitude and productivity journal, with a bold hero, a clear “Browse all products” button and shipping and quality badges.</p><ul class="tags"><li>Online store</li><li>Product-first hero</li><li>Trust badges</li></ul></div></article>
+</section>
+
+<section id="services">
+ <h2>What I can build for you</h2>
+ <p class="sub">Pick one service or combine them. Each comes with a layout that works on phones first.</p>
+ <div class="grid3">
+  <div class="card"><h3>Shopify stores</h3><p>Store setup, products and collections, a theme styled to your brand, and a checkout that’s easy to follow.</p></div>
+  <div class="card"><h3>WordPress and Elementor sites</h3><p>Business and agency websites you can edit yourself, with service pages, enquiry forms and clean layouts.</p></div>
+  <div class="card"><h3>Wix Studio and Velo</h3><p>Custom Wix sites for service businesses, including repair and booking-style pages.</p></div>
+  <div class="card"><h3>Basic SEO</h3><p>Page titles, headings, descriptions and speed checks so your pages are ready to be found.</p></div>
+  <div class="card"><h3>Redesigns</h3><p>Keep what works, fix what doesn’t. A clearer first screen and simpler paths to contact or buy.</p></div>
+  <div class="card"><h3>Edits and fixes</h3><p>New sections, layout fixes and content updates for sites that already exist.</p></div>
+ </div>
+</section>
+
+<section id="process">
+ <h2>How a project runs</h2>
+ <p class="sub">Four steps, and you see progress at each one.</p>
+ <ol class="steps">
+  <li><b>Brief</b><span>You tell me what the site must do and who it’s for. I send back scope and price.</span></li>
+  <li><b>Design</b><span>I lay out the key pages so you can react before anything is built.</span></li>
+  <li><b>Build</b><span>I build it on your platform, test it on phone and desktop, and add SEO basics.</span></li>
+  <li><b>Launch</b><span>I publish, check everything live and show you how to edit it.</span></li>
+ </ol>
+</section>
+
+<section id="contact" style="border-top:0;padding-top:24px">
+ <div class="cta">
+  <h2>Have a site to build or fix?</h2>
+  <p>Send me a short message about your business and what you need. I’ll reply with questions and a first estimate.</p>
+  <div class="btns"><a class="btn main" href="mailto:tgmalikusman@gmail.com?subject=New%20project">Email me</a><a class="btn ghost" href="https://wa.me/923177931625">Message on WhatsApp</a></div>
+  <address>tgmalikusman@gmail.com<br>+92 317 7931625<br>Based in Fateh Jang, Pakistan. Working with clients worldwide.</address>
+ </div>
+</section>
+</main>
+<footer>© 2026 Muhammad Usman</footer>
+</div>
+</body>
+</html>
